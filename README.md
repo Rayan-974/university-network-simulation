@@ -1,4 +1,4 @@
-🏫 UniNet — University Network Architecture
+## 🏫 UniNet — University Network Architecture
 
 An enterprise-grade dual-campus network architecture designed and simulated natively within **Cisco Packet Tracer**. The infrastructure maps out a complete high-availability environment for COMSATS University, seamlessly interconnecting a Main Campus and a remote Branch Campus using logical segmentation, dynamic routing fabrics, automated IP allocation schemes, and hardened edge security controls.
 
